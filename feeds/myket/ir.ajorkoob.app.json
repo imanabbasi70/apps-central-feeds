@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-02T18:08:05.452Z",
+  "generatedAt": "2026-12-02T18:28:37.476Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.ajorkoob.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -15,7 +15,7 @@
       "name": "حافظینو",
       "shortDescription": "",
       "packageName": "ir.hafezino.app",
-      "iconUrl": "",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.hafezino.app",
       "displayOrder": 2,
       "showInAllApps": true,
@@ -84,6 +84,61 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dango.app.webp",
       "storeUrl": "https://myket.ir/app/ir.dango.app",
       "displayOrder": 8,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796234900771",
+      "name": "فاکتورینو",
+      "shortDescription": "",
+      "packageName": "ir.faktorino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.faktorino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.faktorino.app",
+      "displayOrder": 10,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796235333148",
+      "name": "سن نما",
+      "shortDescription": "",
+      "packageName": "ir.sennama.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.sennama.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.sennama.app",
+      "displayOrder": 11,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796235422097",
+      "name": "قبله نشان",
+      "shortDescription": "",
+      "packageName": "ir.ghebleneshan.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghebleneshan.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.ghebleneshan.app",
+      "displayOrder": 12,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796235525034",
+      "name": "بلوکینو",
+      "shortDescription": "",
+      "packageName": "ir.blockino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.blockino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.blockino.app",
+      "displayOrder": 13,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796235723370",
+      "name": "میرزا هَچَل",
+      "shortDescription": "",
+      "packageName": "ir.mirzahachal.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.mirzahachal.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.mirzahachal.app",
+      "displayOrder": 14,
       "showInAllApps": true,
       "targetHostPackages": []
     }

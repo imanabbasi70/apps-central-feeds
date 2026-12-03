@@ -1,15 +1,26 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-02T18:28:37.476Z",
+  "generatedAt": "2026-12-03T17:26:22.337Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.mirzahachal.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
-  "showDescriptions": true,
+  "showDescriptions": false,
   "gridRows": 2,
   "gridColumns": 4,
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
+    {
+      "id": "app-1794756318918",
+      "name": "وامینو",
+      "shortDescription": "",
+      "packageName": "ir.vamino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
+      "storeUrl": "https://cafebazaar.ir/app/ir.vamino.app",
+      "displayOrder": 1,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
     {
       "id": "app-1794756478488",
       "name": "حافظینو",
@@ -18,17 +29,8 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.hafezino.app",
       "displayOrder": 2,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.gahshomar.appir.gahshomar.app",
-        "ir.blockino.app",
-        "ir.mirzahachal.app",
-        "ir.faktorino.app",
-        "ir.adadino.app",
-        "ir.ajorkoob.app",
-        "ir.sudokino.app",
-        "ir.kharjinoo.app"
-      ]
+      "showInAllApps": true,
+      "targetHostPackages": []
     },
     {
       "id": "app-1794853232842",
@@ -115,17 +117,8 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.faktorino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.faktorino.app",
       "displayOrder": 10,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.kharjinoo.app",
-        "ir.mirzahachal.app",
-        "ir.blockino.app",
-        "ir.sudokino.app",
-        "ir.gahshomar.appir.gahshomar.app",
-        "ir.adadino.app",
-        "ir.ghoflino.app",
-        "ir.vamino.app"
-      ]
+      "showInAllApps": true,
+      "targetHostPackages": []
     },
     {
       "id": "app-1796235333148",

@@ -1,15 +1,26 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-02T18:28:37.476Z",
+  "generatedAt": "2026-12-03T17:26:22.337Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.dango.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
-  "showDescriptions": true,
+  "showDescriptions": false,
   "gridRows": 2,
   "gridColumns": 4,
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
+    {
+      "id": "app-1794756318918",
+      "name": "وامینو",
+      "shortDescription": "",
+      "packageName": "ir.vamino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.vamino.app",
+      "displayOrder": 1,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
     {
       "id": "app-1794756478488",
       "name": "حافظینو",

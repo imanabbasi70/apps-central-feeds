@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T11:57:45.417Z",
+  "generatedAt": "2026-12-04T12:05:19.266Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.hafezino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -18,26 +18,6 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.vamino.app",
       "displayOrder": 1,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.kharjinoo.app",
-        "ir.blockino.app",
-        "ir.mirzahachal.app",
-        "ir.hafezino.app",
-        "ir.adadino.app",
-        "ir.gahshomar.appir.gahshomar.app",
-        "ir.sudokino.app",
-        "ir.faktorino.app"
-      ]
-    },
-    {
-      "id": "app-1794853232842",
-      "name": "قفلینو",
-      "shortDescription": "",
-      "packageName": "ir.ghoflino.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghoflino.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.ghoflino.app",
-      "displayOrder": 3,
       "showInAllApps": true,
       "targetHostPackages": []
     },
@@ -49,17 +29,6 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.adadino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.adadino.app",
       "displayOrder": 4,
-      "showInAllApps": true,
-      "targetHostPackages": []
-    },
-    {
-      "id": "app-1794858318652",
-      "name": "خرجینو",
-      "shortDescription": "",
-      "packageName": "ir.kharjinoo.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.kharjinoo.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.kharjinoo.app",
-      "displayOrder": 5,
       "showInAllApps": true,
       "targetHostPackages": []
     },
@@ -93,19 +62,21 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dango.app.webp",
       "storeUrl": "https://myket.ir/app/ir.dango.app",
       "displayOrder": 8,
-      "showInAllApps": true,
-      "targetHostPackages": []
-    },
-    {
-      "id": "app-recovered-ir.ajorkoob.app",
-      "name": "آجرکوب",
-      "shortDescription": "",
-      "packageName": "ir.ajorkoob.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ajorkoob.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.ajorkoob.app",
-      "displayOrder": 9,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.ajorkoob.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-1796234900771",
@@ -115,28 +86,6 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.faktorino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.faktorino.app",
       "displayOrder": 10,
-      "showInAllApps": true,
-      "targetHostPackages": []
-    },
-    {
-      "id": "app-1796235333148",
-      "name": "سن نما",
-      "shortDescription": "",
-      "packageName": "ir.sennama.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.sennama.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.sennama.app",
-      "displayOrder": 11,
-      "showInAllApps": true,
-      "targetHostPackages": []
-    },
-    {
-      "id": "app-1796235422097",
-      "name": "قبله نشان",
-      "shortDescription": "",
-      "packageName": "ir.ghebleneshan.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghebleneshan.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.ghebleneshan.app",
-      "displayOrder": 12,
       "showInAllApps": true,
       "targetHostPackages": []
     },

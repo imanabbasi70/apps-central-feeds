@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T11:57:45.417Z",
+  "generatedAt": "2026-12-04T12:05:19.266Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.sudokino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -18,17 +18,8 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.vamino.app",
       "displayOrder": 1,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.mirzahachal.app",
-        "ir.blockino.app",
-        "ir.sudokino.app",
-        "ir.gahshomar.appir.gahshomar.app",
-        "ir.kharjinoo.app",
-        "ir.adadino.app",
-        "ir.faktorino.app",
-        "ir.hafezino.app"
-      ]
+      "showInAllApps": true,
+      "targetHostPackages": []
     },
     {
       "id": "app-1794756478488",
@@ -38,17 +29,8 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.hafezino.app",
       "displayOrder": 2,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.vamino.app",
-        "ir.faktorino.app",
-        "ir.gahshomar.appir.gahshomar.app",
-        "ir.dango.app",
-        "ir.mirzahachal.app",
-        "ir.blockino.app",
-        "ir.sudokino.app",
-        "ir.adadino.app"
-      ]
+      "showInAllApps": true,
+      "targetHostPackages": []
     },
     {
       "id": "app-1794853232842",
@@ -58,8 +40,20 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghoflino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.ghoflino.app",
       "displayOrder": 3,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.dango.app",
+        "ir.ajorkoob.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-1794858221623",
@@ -82,11 +76,11 @@
       "displayOrder": 5,
       "showInAllApps": false,
       "targetHostPackages": [
-        "ir.hafezino.app",
         "ir.ghoflino.app",
         "ir.gahshomar.appir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
+        "ir.ajorkoob.app",
         "ir.faktorino.app",
         "ir.sennama.app",
         "ir.ghebleneshan.app",
@@ -115,8 +109,21 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dango.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.dango.app",
       "displayOrder": 8,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.ajorkoob.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-recovered-ir.ajorkoob.app",
@@ -126,8 +133,19 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ajorkoob.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.ajorkoob.app",
       "displayOrder": 9,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.ghoflino.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.dango.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-1796234900771",
@@ -148,8 +166,20 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.sennama.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.sennama.app",
       "displayOrder": 11,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.ghoflino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.dango.app",
+        "ir.ajorkoob.app",
+        "ir.faktorino.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-1796235422097",
@@ -159,8 +189,20 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghebleneshan.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.ghebleneshan.app",
       "displayOrder": 12,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.ghoflino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.dango.app",
+        "ir.ajorkoob.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app"
+      ]
     },
     {
       "id": "app-1796235525034",

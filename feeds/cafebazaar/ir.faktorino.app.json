@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:43:27.460Z",
+  "generatedAt": "2026-12-04T09:53:03.922Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.faktorino.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -10,17 +10,6 @@
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
-    {
-      "id": "app-1794756318918",
-      "name": "وامینو",
-      "shortDescription": "",
-      "packageName": "ir.vamino.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
-      "storeUrl": "https://cafebazaar.ir/app/ir.vamino.app",
-      "displayOrder": 1,
-      "showInAllApps": true,
-      "targetHostPackages": []
-    },
     {
       "id": "app-1794756478488",
       "name": "حافظینو",

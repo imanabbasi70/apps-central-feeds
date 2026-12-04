@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:43:27.460Z",
+  "generatedAt": "2026-12-04T09:53:03.922Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.mirzahachal.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -18,8 +18,17 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.vamino.app",
       "displayOrder": 1,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.mirzahachal.app",
+        "ir.blockino.app",
+        "ir.sudokino.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.kharjinoo.app",
+        "ir.adadino.app",
+        "ir.ghoflino.app",
+        "ir.hafezino.app"
+      ]
     },
     {
       "id": "app-1794756478488",

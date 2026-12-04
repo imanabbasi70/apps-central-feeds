@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:43:27.460Z",
+  "generatedAt": "2026-12-04T09:53:03.922Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.hafezino.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -18,8 +18,17 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.vamino.app",
       "displayOrder": 1,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.adadino.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app"
+      ]
     },
     {
       "id": "app-1794853232842",

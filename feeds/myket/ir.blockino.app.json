@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:53:03.922Z",
+  "generatedAt": "2026-12-04T09:53:51.812Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.blockino.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -24,10 +24,10 @@
         "ir.blockino.app",
         "ir.mirzahachal.app",
         "ir.hafezino.app",
-        "ir.ghoflino.app",
         "ir.adadino.app",
         "ir.gahshomar.appir.gahshomar.app",
-        "ir.sudokino.app"
+        "ir.sudokino.app",
+        "ir.faktorino.app"
       ]
     },
     {

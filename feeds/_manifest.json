@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-04T09:53:03.922Z",
+  "publishedAt": "2026-12-04T09:53:51.812Z",
   "totalApps": 14,
   "stores": [
     "cafebazaar",
@@ -16,7 +16,7 @@
     {
       "store": "cafebazaar",
       "packageName": "ir.ghoflino.app",
-      "itemsCount": 13,
+      "itemsCount": 12,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.ghoflino.app.json"
     },
     {
@@ -52,7 +52,7 @@
     {
       "store": "cafebazaar",
       "packageName": "ir.faktorino.app",
-      "itemsCount": 12,
+      "itemsCount": 13,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.faktorino.app.json"
     },
     {
@@ -100,7 +100,7 @@
     {
       "store": "myket",
       "packageName": "ir.ghoflino.app",
-      "itemsCount": 13,
+      "itemsCount": 12,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.ghoflino.app.json"
     },
     {
@@ -136,7 +136,7 @@
     {
       "store": "myket",
       "packageName": "ir.faktorino.app",
-      "itemsCount": 12,
+      "itemsCount": 13,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.faktorino.app.json"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:53:51.812Z",
+  "generatedAt": "2026-12-04T10:08:04.006Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.kharjinoo.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -26,20 +26,9 @@
         "ir.gahshomar.appir.gahshomar.app",
         "ir.kharjinoo.app",
         "ir.adadino.app",
-        "ir.hafezino.app",
-        "ir.faktorino.app"
+        "ir.faktorino.app",
+        "ir.hafezino.app"
       ]
-    },
-    {
-      "id": "app-1794756478488",
-      "name": "حافظینو",
-      "shortDescription": "",
-      "packageName": "ir.hafezino.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
-      "storeUrl": "https://cafebazaar.ir/app/ir.hafezino.app",
-      "displayOrder": 2,
-      "showInAllApps": true,
-      "targetHostPackages": []
     },
     {
       "id": "app-1794853232842",

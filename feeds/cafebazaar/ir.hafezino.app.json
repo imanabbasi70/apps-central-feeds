@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T09:53:51.812Z",
+  "generatedAt": "2026-12-04T10:08:04.006Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.hafezino.app",
   "boxTitle": "سایر اپلیکیشن‌های ما",
@@ -26,8 +26,8 @@
         "ir.gahshomar.appir.gahshomar.app",
         "ir.kharjinoo.app",
         "ir.adadino.app",
-        "ir.hafezino.app",
-        "ir.faktorino.app"
+        "ir.faktorino.app",
+        "ir.hafezino.app"
       ]
     },
     {
@@ -60,8 +60,21 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.kharjinoo.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.kharjinoo.app",
       "displayOrder": 5,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.gahshomar.appir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.dango.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.adadino.app",
+        "ir.vamino.app"
+      ]
     },
     {
       "id": "app-1794858421669",

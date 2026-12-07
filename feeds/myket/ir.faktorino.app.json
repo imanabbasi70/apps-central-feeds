@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-04T12:23:00.642Z",
+  "generatedAt": "2026-12-07T16:08:25.414Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.faktorino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -18,8 +18,22 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.vamino.app.webp",
       "storeUrl": "https://myket.ir/app/ir.vamino.app",
       "displayOrder": 1,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.adadino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.ajorkoob.app",
+        "ir.dango.app"
+      ]
     },
     {
       "id": "app-1794756478488",
@@ -43,7 +57,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.kharjinoo.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
         "ir.ajorkoob.app",
@@ -77,7 +91,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.ghoflino.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
         "ir.ajorkoob.app",
@@ -87,19 +101,34 @@
         "ir.blockino.app",
         "ir.mirzahachal.app",
         "ir.adadino.app",
-        "ir.vamino.app"
+        "ir.vamino.app",
+        "com.vamsanj.app"
       ]
     },
     {
       "id": "app-1794858421669",
       "name": "گاه شمار",
       "shortDescription": "",
-      "packageName": "ir.gahshomar.appir.gahshomar.app",
+      "packageName": "ir.gahshomar.app",
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.gahshomar.appir.gahshomar.app.webp",
       "storeUrl": "https://myket.ir/app/ir.gahshomar.app",
       "displayOrder": 6,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.vamino.app",
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.adadino.app",
+        "ir.kharjinoo.app",
+        "ir.sudokino.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "ir.ajorkoob.app",
+        "ir.dango.app"
+      ]
     },
     {
       "id": "app-1794858486257",
@@ -125,7 +154,7 @@
         "ir.hafezino.app",
         "ir.ghoflino.app",
         "ir.kharjinoo.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.ajorkoob.app",
         "ir.faktorino.app",
@@ -148,7 +177,7 @@
       "targetHostPackages": [
         "ir.ghoflino.app",
         "ir.kharjinoo.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
         "ir.faktorino.app",
@@ -171,7 +200,7 @@
       "targetHostPackages": [
         "ir.ghoflino.app",
         "ir.kharjinoo.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
         "ir.ajorkoob.app",
@@ -194,7 +223,7 @@
       "targetHostPackages": [
         "ir.ghoflino.app",
         "ir.kharjinoo.app",
-        "ir.gahshomar.appir.gahshomar.app",
+        "ir.gahshomar.app",
         "ir.sudokino.app",
         "ir.dango.app",
         "ir.ajorkoob.app",
@@ -202,7 +231,8 @@
         "ir.sennama.app",
         "ir.blockino.app",
         "ir.mirzahachal.app",
-        "ir.adadino.app"
+        "ir.adadino.app",
+        "com.vamsanj.app"
       ]
     },
     {
@@ -224,6 +254,17 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.mirzahachal.app.webp",
       "storeUrl": "https://myket.ir/app/ir.mirzahachal.app",
       "displayOrder": 14,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796658909380",
+      "name": "وام سنج",
+      "shortDescription": "",
+      "packageName": "com.vamsanj.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/com.vamsanj.app.webp",
+      "storeUrl": "https://myket.ir/app/com.vamsanj.app",
+      "displayOrder": 15,
       "showInAllApps": true,
       "targetHostPackages": []
     }

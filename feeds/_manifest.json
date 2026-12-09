@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-07T16:08:25.414Z",
+  "publishedAt": "2026-12-09T11:56:08.818Z",
   "totalApps": 15,
   "stores": [
     "cafebazaar",
@@ -58,7 +58,7 @@
     {
       "store": "cafebazaar",
       "packageName": "ir.sennama.app",
-      "itemsCount": 14,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.sennama.app.json"
     },
     {
@@ -124,7 +124,7 @@
     {
       "store": "myket",
       "packageName": "ir.kharjinoo.app",
-      "itemsCount": 14,
+      "itemsCount": 13,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.kharjinoo.app.json"
     },
     {
@@ -148,7 +148,7 @@
     {
       "store": "myket",
       "packageName": "ir.sennama.app",
-      "itemsCount": 14,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.sennama.app.json"
     },
     {

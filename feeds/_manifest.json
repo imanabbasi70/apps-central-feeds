@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-10T12:38:14.207Z",
+  "publishedAt": "2026-12-10T19:08:10.868Z",
   "totalApps": 16,
   "stores": [
     "cafebazaar",
@@ -87,6 +87,12 @@
     },
     {
       "store": "cafebazaar",
+      "packageName": "ir.dateconverter.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.dateconverter.app.json"
+    },
+    {
+      "store": "cafebazaar",
       "packageName": "ir.ajorkoob.app",
       "itemsCount": 15,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.ajorkoob.app.json"
@@ -96,12 +102,6 @@
       "packageName": "ir.dango.app",
       "itemsCount": 15,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.dango.app.json"
-    },
-    {
-      "store": "cafebazaar",
-      "packageName": "ir.dateconverter.app",
-      "itemsCount": 8,
-      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.dateconverter.app.json"
     },
     {
       "store": "myket",
@@ -183,6 +183,12 @@
     },
     {
       "store": "myket",
+      "packageName": "ir.dateconverter.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.dateconverter.app.json"
+    },
+    {
+      "store": "myket",
       "packageName": "ir.ajorkoob.app",
       "itemsCount": 15,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.ajorkoob.app.json"
@@ -192,12 +198,6 @@
       "packageName": "ir.dango.app",
       "itemsCount": 15,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.dango.app.json"
-    },
-    {
-      "store": "myket",
-      "packageName": "ir.dateconverter.app",
-      "itemsCount": 8,
-      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.dateconverter.app.json"
     }
   ]
 }

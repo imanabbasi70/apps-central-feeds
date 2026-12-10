@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-09T11:56:08.818Z",
+  "generatedAt": "2026-12-10T12:38:14.207Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "com.vamsanj.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -18,8 +18,23 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.hafezino.app",
       "displayOrder": 2,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.vamino.app",
+        "ir.ghoflino.app",
+        "ir.adadino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.faktorino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "com.vamsanj.app",
+        "ir.ajorkoob.app",
+        "ir.dango.app"
+      ]
     },
     {
       "id": "app-1794858221623",
@@ -53,7 +68,8 @@
         "ir.mirzahachal.app",
         "ir.adadino.app",
         "ir.vamino.app",
-        "com.vamsanj.app"
+        "com.vamsanj.app",
+        "ir.dateconverter.app"
       ]
     },
     {
@@ -75,8 +91,23 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.faktorino.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.faktorino.app",
       "displayOrder": 10,
-      "showInAllApps": true,
-      "targetHostPackages": []
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.vamino.app",
+        "ir.hafezino.app",
+        "ir.ghoflino.app",
+        "ir.adadino.app",
+        "ir.kharjinoo.app",
+        "ir.gahshomar.app",
+        "ir.sudokino.app",
+        "ir.sennama.app",
+        "ir.ghebleneshan.app",
+        "ir.blockino.app",
+        "ir.mirzahachal.app",
+        "com.vamsanj.app",
+        "ir.ajorkoob.app",
+        "ir.dango.app"
+      ]
     },
     {
       "id": "app-1796235422097",
@@ -99,7 +130,8 @@
         "ir.mirzahachal.app",
         "ir.adadino.app",
         "com.vamsanj.app",
-        "ir.sennama.app"
+        "ir.sennama.app",
+        "ir.dateconverter.app"
       ]
     },
     {
@@ -121,6 +153,17 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.mirzahachal.app.webp",
       "storeUrl": "https://cafebazaar.ir/app/ir.mirzahachal.app",
       "displayOrder": 14,
+      "showInAllApps": true,
+      "targetHostPackages": []
+    },
+    {
+      "id": "app-1796906151678",
+      "name": "تبدیل تاریخ",
+      "shortDescription": "",
+      "packageName": "ir.dateconverter.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dateconverter.app.webp",
+      "storeUrl": "https://cafebazaar.ir/app/ir.dateconverter.app",
+      "displayOrder": 16,
       "showInAllApps": true,
       "targetHostPackages": []
     }

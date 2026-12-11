@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-10T19:08:10.868Z",
-  "totalApps": 16,
+  "publishedAt": "2026-12-11T14:39:47.853Z",
+  "totalApps": 17,
   "stores": [
     "cafebazaar",
     "myket"
@@ -10,79 +10,79 @@
     {
       "store": "cafebazaar",
       "packageName": "ir.vamino.app",
-      "itemsCount": 10,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.vamino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.hafezino.app",
-      "itemsCount": 10,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.hafezino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.ghoflino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.ghoflino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.adadino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.adadino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.kharjinoo.app",
-      "itemsCount": 14,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.kharjinoo.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.gahshomar.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.gahshomar.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.sudokino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.sudokino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.faktorino.app",
-      "itemsCount": 15,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.faktorino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.sennama.app",
-      "itemsCount": 9,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.sennama.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.ghebleneshan.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.ghebleneshan.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.blockino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.blockino.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.mirzahachal.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.mirzahachal.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "com.vamsanj.app",
-      "itemsCount": 9,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/com.vamsanj.app.json"
     },
     {
@@ -93,92 +93,98 @@
     },
     {
       "store": "cafebazaar",
+      "packageName": "ir.havasanj.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.havasanj.app.json"
+    },
+    {
+      "store": "cafebazaar",
       "packageName": "ir.ajorkoob.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.ajorkoob.app.json"
     },
     {
       "store": "cafebazaar",
       "packageName": "ir.dango.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.dango.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.vamino.app",
-      "itemsCount": 10,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.vamino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.hafezino.app",
-      "itemsCount": 10,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.hafezino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.ghoflino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.ghoflino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.adadino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.adadino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.kharjinoo.app",
-      "itemsCount": 14,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.kharjinoo.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.gahshomar.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.gahshomar.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.sudokino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.sudokino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.faktorino.app",
-      "itemsCount": 15,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.faktorino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.sennama.app",
-      "itemsCount": 9,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.sennama.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.ghebleneshan.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.ghebleneshan.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.blockino.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.blockino.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.mirzahachal.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.mirzahachal.app.json"
     },
     {
       "store": "myket",
       "packageName": "com.vamsanj.app",
-      "itemsCount": 9,
+      "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/com.vamsanj.app.json"
     },
     {
@@ -189,14 +195,20 @@
     },
     {
       "store": "myket",
+      "packageName": "ir.havasanj.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.havasanj.app.json"
+    },
+    {
+      "store": "myket",
       "packageName": "ir.ajorkoob.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.ajorkoob.app.json"
     },
     {
       "store": "myket",
       "packageName": "ir.dango.app",
-      "itemsCount": 15,
+      "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.dango.app.json"
     }
   ]

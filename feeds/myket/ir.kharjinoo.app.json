@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:31:19.399Z",
+  "generatedAt": "2026-12-12T15:34:58.379Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.kharjinoo.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -9,5 +9,134 @@
   "gridColumns": 4,
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
-  "apps": []
+  "apps": [
+    {
+      "id": "app-1794756478488",
+      "name": "حافظینو",
+      "shortDescription": "",
+      "packageName": "ir.hafezino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.hafezino.app",
+      "displayOrder": 2,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-1794858421669",
+      "name": "گاه شمار",
+      "shortDescription": "",
+      "packageName": "ir.gahshomar.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.gahshomar.appir.gahshomar.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.gahshomar.app",
+      "displayOrder": 6,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "com.vamsanj.app"
+      ]
+    },
+    {
+      "id": "app-1794858486257",
+      "name": "سودوکینو",
+      "shortDescription": "",
+      "packageName": "ir.sudokino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.sudokino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.sudokino.app",
+      "displayOrder": 7,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.kharjinoo.app",
+        "ir.faktorino.app",
+        "com.vamsanj.app",
+        "ir.dateconverter.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-recovered-ir.dango.app",
+      "name": "دنگو",
+      "shortDescription": "",
+      "packageName": "ir.dango.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dango.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.dango.app",
+      "displayOrder": 8,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.dateconverter.app"
+      ]
+    },
+    {
+      "id": "app-recovered-ir.ajorkoob.app",
+      "name": "آجرکوب",
+      "shortDescription": "",
+      "packageName": "ir.ajorkoob.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ajorkoob.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.ajorkoob.app",
+      "displayOrder": 9,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.kharjinoo.app",
+        "ir.faktorino.app",
+        "com.vamsanj.app",
+        "ir.dateconverter.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-1796234900771",
+      "name": "فاکتورینو",
+      "shortDescription": "",
+      "packageName": "ir.faktorino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.faktorino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.faktorino.app",
+      "displayOrder": 10,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.dateconverter.app"
+      ]
+    },
+    {
+      "id": "app-1796235525034",
+      "name": "بلوکینو",
+      "shortDescription": "",
+      "packageName": "ir.blockino.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.blockino.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.blockino.app",
+      "displayOrder": 13,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.kharjinoo.app",
+        "ir.faktorino.app",
+        "com.vamsanj.app",
+        "ir.dateconverter.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-1796235723370",
+      "name": "میرزا هَچَل",
+      "shortDescription": "",
+      "packageName": "ir.mirzahachal.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.mirzahachal.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.mirzahachal.app",
+      "displayOrder": 14,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.kharjinoo.app",
+        "ir.faktorino.app",
+        "com.vamsanj.app",
+        "ir.dateconverter.app",
+        "ir.havasanj.app"
+      ]
+    }
+  ]
 }

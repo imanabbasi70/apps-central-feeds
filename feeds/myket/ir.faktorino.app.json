@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:31:19.399Z",
+  "generatedAt": "2026-12-12T15:34:58.379Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.faktorino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -10,33 +10,6 @@
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
-    {
-      "id": "app-1794756478488",
-      "name": "حافظینو",
-      "shortDescription": "",
-      "packageName": "ir.hafezino.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.hafezino.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.hafezino.app",
-      "displayOrder": 2,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.faktorino.app"
-      ]
-    },
-    {
-      "id": "app-1794858421669",
-      "name": "گاه شمار",
-      "shortDescription": "",
-      "packageName": "ir.gahshomar.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.gahshomar.appir.gahshomar.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.gahshomar.app",
-      "displayOrder": 6,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.faktorino.app",
-        "ir.dateconverter.app"
-      ]
-    },
     {
       "id": "app-1794858486257",
       "name": "سودوکینو",
@@ -48,23 +21,10 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
-      ]
-    },
-    {
-      "id": "app-recovered-ir.dango.app",
-      "name": "دنگو",
-      "shortDescription": "",
-      "packageName": "ir.dango.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dango.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.dango.app",
-      "displayOrder": 8,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.faktorino.app",
         "ir.havasanj.app"
       ]
     },
@@ -79,6 +39,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
@@ -96,7 +57,21 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.faktorino.app",
-        "ir.havasanj.app"
+        "ir.dateconverter.app"
+      ]
+    },
+    {
+      "id": "app-1796235422097",
+      "name": "قبله نشان",
+      "shortDescription": "",
+      "packageName": "ir.ghebleneshan.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghebleneshan.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.ghebleneshan.app",
+      "displayOrder": 12,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.faktorino.app",
+        "ir.dateconverter.app"
       ]
     },
     {
@@ -110,6 +85,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
@@ -127,9 +103,38 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-1796658909380",
+      "name": "وام سنج",
+      "shortDescription": "",
+      "packageName": "com.vamsanj.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/com.vamsanj.app.webp",
+      "storeUrl": "https://myket.ir/app/com.vamsanj.app",
+      "displayOrder": 15,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.faktorino.app",
+        "ir.havasanj.app"
+      ]
+    },
+    {
+      "id": "app-1796906151678",
+      "name": "تبدیل تاریخ",
+      "shortDescription": "",
+      "packageName": "ir.dateconverter.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.dateconverter.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.dateconverter.app",
+      "displayOrder": 16,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.faktorino.app",
         "ir.havasanj.app"
       ]
     }

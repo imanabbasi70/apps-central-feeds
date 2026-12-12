@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:31:19.399Z",
+  "generatedAt": "2026-12-12T15:34:58.379Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.hafezino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -20,7 +20,8 @@
       "displayOrder": 1,
       "showInAllApps": false,
       "targetHostPackages": [
-        "ir.hafezino.app"
+        "ir.hafezino.app",
+        "ir.havasanj.app"
       ]
     },
     {
@@ -47,7 +48,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
-        "ir.dateconverter.app"
+        "com.vamsanj.app"
       ]
     },
     {
@@ -61,7 +62,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
-        "ir.dateconverter.app"
+        "com.vamsanj.app"
       ]
     },
     {
@@ -75,6 +76,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
@@ -92,6 +94,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
@@ -109,6 +112,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
@@ -126,6 +130,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
+        "ir.kharjinoo.app",
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:34:58.379Z",
+  "generatedAt": "2026-12-15T15:06:56.228Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "com.vamsanj.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -39,20 +39,6 @@
       ]
     },
     {
-      "id": "app-1794858421669",
-      "name": "گاه شمار",
-      "shortDescription": "",
-      "packageName": "ir.gahshomar.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.gahshomar.appir.gahshomar.app.webp",
-      "storeUrl": "https://cafebazaar.ir/app/ir.gahshomar.app",
-      "displayOrder": 6,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.kharjinoo.app",
-        "com.vamsanj.app"
-      ]
-    },
-    {
       "id": "app-1794858486257",
       "name": "سودوکینو",
       "shortDescription": "",
@@ -67,7 +53,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -85,7 +72,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -103,7 +91,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -121,7 +110,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -134,7 +124,22 @@
       "displayOrder": 17,
       "showInAllApps": false,
       "targetHostPackages": [
-        "com.vamsanj.app"
+        "com.vamsanj.app",
+        "com.gheblesanj.app"
+      ]
+    },
+    {
+      "id": "app-1797347088923",
+      "name": "قبله سنج",
+      "shortDescription": "",
+      "packageName": "com.gheblesanj.app",
+      "iconUrl": "",
+      "storeUrl": "https://cafebazaar.ir/app/com.gheblesanj.app",
+      "displayOrder": 18,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "com.vamsanj.app",
+        "ir.havasanj.app"
       ]
     }
   ]

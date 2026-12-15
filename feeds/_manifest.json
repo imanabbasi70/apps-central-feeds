@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-12T15:34:58.379Z",
-  "totalApps": 17,
+  "publishedAt": "2026-12-15T15:06:56.228Z",
+  "totalApps": 18,
   "stores": [
     "cafebazaar",
     "myket"
@@ -110,6 +110,12 @@
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/ir.dango.app.json"
     },
     {
+      "store": "cafebazaar",
+      "packageName": "com.gheblesanj.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/com.gheblesanj.app.json"
+    },
+    {
       "store": "myket",
       "packageName": "ir.vamino.app",
       "itemsCount": 0,
@@ -210,6 +216,12 @@
       "packageName": "ir.dango.app",
       "itemsCount": 0,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/ir.dango.app.json"
+    },
+    {
+      "store": "myket",
+      "packageName": "com.gheblesanj.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/com.gheblesanj.app.json"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:34:58.379Z",
+  "generatedAt": "2026-12-15T15:06:56.228Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.dateconverter.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -10,6 +10,20 @@
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
+    {
+      "id": "app-1794858421669",
+      "name": "گاه شمار",
+      "shortDescription": "",
+      "packageName": "ir.gahshomar.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.gahshomar.appir.gahshomar.app.webp",
+      "storeUrl": "https://myket.ir/app/ir.gahshomar.app",
+      "displayOrder": 6,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.kharjinoo.app",
+        "ir.dateconverter.app"
+      ]
+    },
     {
       "id": "app-1794858486257",
       "name": "سودوکینو",
@@ -25,7 +39,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -57,7 +72,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -89,20 +105,6 @@
       ]
     },
     {
-      "id": "app-1796235422097",
-      "name": "قبله نشان",
-      "shortDescription": "",
-      "packageName": "ir.ghebleneshan.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghebleneshan.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.ghebleneshan.app",
-      "displayOrder": 12,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.faktorino.app",
-        "ir.dateconverter.app"
-      ]
-    },
-    {
       "id": "app-1796235525034",
       "name": "بلوکینو",
       "shortDescription": "",
@@ -117,7 +119,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -135,7 +138,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     }
   ]

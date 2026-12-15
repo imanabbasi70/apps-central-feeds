@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-12T15:34:58.379Z",
+  "generatedAt": "2026-12-15T15:06:56.228Z",
   "storeChannel": "myket",
   "hostPackageName": "ir.hafezino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -21,7 +21,7 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.hafezino.app",
-        "ir.havasanj.app"
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -34,7 +34,8 @@
       "displayOrder": 3,
       "showInAllApps": false,
       "targetHostPackages": [
-        "ir.hafezino.app"
+        "ir.hafezino.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -80,7 +81,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -98,7 +100,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -116,7 +119,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     },
     {
@@ -134,7 +138,8 @@
         "ir.faktorino.app",
         "com.vamsanj.app",
         "ir.dateconverter.app",
-        "ir.havasanj.app"
+        "ir.havasanj.app",
+        "com.gheblesanj.app"
       ]
     }
   ]

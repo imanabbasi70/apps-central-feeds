@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-15T15:06:56.228Z",
+  "generatedAt": "2026-12-17T09:04:53.573Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.dateconverter.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -10,6 +10,20 @@
   "autoRotate": true,
   "rotationIntervalSeconds": 4,
   "apps": [
+    {
+      "id": "app-1794858318652",
+      "name": "خرجینو",
+      "shortDescription": "",
+      "packageName": "ir.kharjinoo.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.kharjinoo.app.webp",
+      "storeUrl": "https://cafebazaar.ir/app/ir.kharjinoo.app",
+      "displayOrder": 5,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "ir.hafezino.app",
+        "ir.dateconverter.app"
+      ]
+    },
     {
       "id": "app-1794858421669",
       "name": "گاه شمار",
@@ -40,7 +54,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -73,7 +88,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -87,21 +103,8 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.kharjinoo.app",
-        "ir.dateconverter.app"
-      ]
-    },
-    {
-      "id": "app-1796235333148",
-      "name": "سن نما",
-      "shortDescription": "",
-      "packageName": "ir.sennama.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.sennama.app.webp",
-      "storeUrl": "https://cafebazaar.ir/app/ir.sennama.app",
-      "displayOrder": 11,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.faktorino.app",
-        "ir.dateconverter.app"
+        "ir.dateconverter.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -120,7 +123,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -139,7 +143,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-15T15:06:56.228Z",
+  "generatedAt": "2026-12-17T09:04:53.573Z",
   "storeChannel": "myket",
   "hostPackageName": "com.gheblesanj.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -39,20 +39,6 @@
       ]
     },
     {
-      "id": "app-1794853232842",
-      "name": "قفلینو",
-      "shortDescription": "",
-      "packageName": "ir.ghoflino.app",
-      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.ghoflino.app.webp",
-      "storeUrl": "https://myket.ir/app/ir.ghoflino.app",
-      "displayOrder": 3,
-      "showInAllApps": false,
-      "targetHostPackages": [
-        "ir.hafezino.app",
-        "com.gheblesanj.app"
-      ]
-    },
-    {
       "id": "app-1794858486257",
       "name": "سودوکینو",
       "shortDescription": "",
@@ -68,7 +54,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -87,7 +74,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -106,7 +94,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -125,7 +114,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -136,6 +126,20 @@
       "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/ir.havasanj.app.webp",
       "storeUrl": "https://myket.ir/app/ir.havasanj.app",
       "displayOrder": 17,
+      "showInAllApps": false,
+      "targetHostPackages": [
+        "com.vamsanj.app",
+        "com.gheblesanj.app"
+      ]
+    },
+    {
+      "id": "app-1797498022698",
+      "name": "محاسبه سن",
+      "shortDescription": "",
+      "packageName": "com.agecalculator.app",
+      "iconUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/icons/com.agecalculator.app.webp",
+      "storeUrl": "https://myket.ir/app/com.",
+      "displayOrder": 19,
       "showInAllApps": false,
       "targetHostPackages": [
         "com.vamsanj.app",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "3.0",
-  "generatedAt": "2026-12-15T15:06:56.228Z",
+  "generatedAt": "2026-12-17T09:04:53.573Z",
   "storeChannel": "cafebazaar",
   "hostPackageName": "ir.faktorino.app",
   "boxTitle": "اپ‌های پیشنهادی",
@@ -26,7 +26,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -45,7 +46,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -59,7 +61,8 @@
       "showInAllApps": false,
       "targetHostPackages": [
         "ir.faktorino.app",
-        "ir.dateconverter.app"
+        "ir.havasanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -92,7 +95,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {
@@ -111,7 +115,8 @@
         "com.vamsanj.app",
         "ir.dateconverter.app",
         "ir.havasanj.app",
-        "com.gheblesanj.app"
+        "com.gheblesanj.app",
+        "com.agecalculator.app"
       ]
     },
     {

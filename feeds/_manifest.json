@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0",
-  "publishedAt": "2026-12-15T15:06:56.228Z",
-  "totalApps": 18,
+  "publishedAt": "2026-12-17T09:04:53.573Z",
+  "totalApps": 19,
   "stores": [
     "cafebazaar",
     "myket"
@@ -116,6 +116,12 @@
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/com.gheblesanj.app.json"
     },
     {
+      "store": "cafebazaar",
+      "packageName": "com.agecalculator.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/cafebazaar/com.agecalculator.app.json"
+    },
+    {
       "store": "myket",
       "packageName": "ir.vamino.app",
       "itemsCount": 0,
@@ -222,6 +228,12 @@
       "packageName": "com.gheblesanj.app",
       "itemsCount": 8,
       "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/com.gheblesanj.app.json"
+    },
+    {
+      "store": "myket",
+      "packageName": "com.agecalculator.app",
+      "itemsCount": 8,
+      "rawUrl": "https://raw.githubusercontent.com/imanabbasi70/apps-central-feeds/main/feeds/myket/com.agecalculator.app.json"
     }
   ]
 }
